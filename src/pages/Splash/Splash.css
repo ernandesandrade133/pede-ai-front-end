@@ -1,0 +1,69 @@
+.splash {
+  min-height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    #ff3131,
+    #f52b2b
+  );
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+  overflow: hidden;
+}
+
+.splash-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon {
+  width: 75px;
+  height: 75px;
+
+  background-color: white;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 38px;
+
+  margin-bottom: 12px;
+}
+
+.splash-logo h1 {
+  color: white;
+
+  font-size: 42px;
+  line-height: 0.9;
+
+  font-weight: 800;
+
+  text-align: center;
+
+  margin: 0;
+}
+
+.splash-dots {
+  position: absolute;
+  bottom: 30px;
+
+  display: flex;
+  gap: 8px;
+}
+
+.splash-dots span {
+  width: 6px;
+  height: 6px;
+
+  background-color: white;
+
+  border-radius: 50%;
+}
