@@ -1,0 +1,267 @@
+.cardapio {
+  min-height: 100vh;
+
+  background: #f7f7f7;
+
+  padding: 20px;
+}
+
+.cardapio-content {
+  width: 100%;
+  max-width: 390px;
+
+  margin: 0 auto;
+}
+
+.cardapio-header {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 25px;
+}
+
+.cardapio-header > div:nth-child(2) {
+  flex: 1;
+}
+
+.cardapio-header p {
+  color: #777;
+
+  font-size: 13px;
+
+  margin-bottom: 4px;
+}
+
+.cardapio-header h1 {
+  color: #333;
+
+  font-size: 23px;
+
+  margin: 0;
+}
+
+.cardapio-back {
+  width: 40px;
+  height: 40px;
+
+  background: white;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #ff3131;
+
+  font-size: 30px;
+
+  text-decoration: none;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.cardapio-icon {
+  width: 45px;
+  height: 45px;
+
+  background: #ff3131;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  font-size: 22px;
+}
+
+.cardapio-intro {
+  margin-bottom: 20px;
+}
+
+.cardapio-intro h2 {
+  color: #333;
+
+  font-size: 18px;
+
+  margin-bottom: 5px;
+}
+
+.cardapio-intro p {
+  color: #777;
+
+  font-size: 12px;
+
+  line-height: 1.4;
+}
+
+.cardapio-vazio {
+  background: white;
+
+  border-radius: 10px;
+
+  padding: 40px 20px;
+
+  text-align: center;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.cardapio-vazio-icon {
+  width: 65px;
+  height: 65px;
+
+  margin: 0 auto 15px;
+
+  background: #fff0f0;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  font-size: 30px;
+}
+
+.cardapio-vazio h3 {
+  color: #333;
+
+  font-size: 17px;
+
+  margin-bottom: 8px;
+}
+
+.cardapio-vazio p {
+  color: #777;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+
+  margin-bottom: 20px;
+}
+
+.cardapio-add {
+  background: #ff3131;
+
+  color: white;
+
+  border-radius: 5px;
+
+  padding: 14px 20px;
+
+  font-size: 12px;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+}
+
+.cardapio-add:hover {
+  background: #e62525;
+}
+
+.cardapio-lista {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 22px;
+}
+
+.cardapio-categoria h2 {
+  color: #ff3131;
+
+  font-size: 17px;
+
+  margin-bottom: 10px;
+
+  border-left: 4px solid #ff3131;
+
+  padding-left: 8px;
+}
+
+.cardapio-produtos {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.cardapio-produto {
+  background: white;
+
+  border-radius: 8px;
+
+  padding: 12px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.cardapio-produto-icon {
+  width: 50px;
+  height: 50px;
+
+  background: #fff0f0;
+
+  border-radius: 8px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  font-size: 23px;
+
+  flex-shrink: 0;
+}
+
+.cardapio-produto-info {
+  flex: 1;
+
+  min-width: 0;
+}
+
+.cardapio-produto-info h3 {
+  color: #333;
+
+  font-size: 15px;
+
+  margin-bottom: 4px;
+}
+
+.cardapio-produto-info p {
+  color: #777;
+
+  font-size: 11px;
+
+  line-height: 1.4;
+
+  margin-bottom: 6px;
+}
+
+.cardapio-produto-info strong {
+  color: #333;
+
+  font-size: 14px;
+}

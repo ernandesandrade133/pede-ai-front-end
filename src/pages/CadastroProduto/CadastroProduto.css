@@ -1,0 +1,182 @@
+.cadastro-produto {
+  min-height: 100vh;
+
+  background: #f7f7f7;
+
+  padding: 20px;
+}
+
+.cadastro-produto-content {
+  width: 100%;
+  max-width: 390px;
+
+  margin: 0 auto;
+}
+
+/* CABEÇALHO */
+
+.cadastro-produto-header {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 30px;
+}
+
+.cadastro-produto-header > div:nth-child(2) {
+  flex: 1;
+}
+
+.cadastro-produto-header p {
+  color: #777;
+
+  font-size: 13px;
+
+  margin-bottom: 4px;
+}
+
+.cadastro-produto-header h1 {
+  color: #333;
+
+  font-size: 23px;
+
+  margin: 0;
+}
+
+.cadastro-produto-back {
+  width: 40px;
+  height: 40px;
+
+  background: white;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #ff3131;
+
+  font-size: 30px;
+
+  text-decoration: none;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.cadastro-produto-icon {
+  width: 45px;
+  height: 45px;
+
+  background: #ff3131;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  font-size: 22px;
+}
+
+/* FORMULÁRIO */
+
+.produto-form {
+  width: 100%;
+
+  background: white;
+
+  border-radius: 10px;
+
+  padding: 20px;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.produto-form-group {
+  display: flex;
+
+  flex-direction: column;
+
+  margin-bottom: 18px;
+}
+
+.produto-form-group label {
+  color: #333;
+
+  font-size: 14px;
+
+  font-weight: bold;
+
+  margin-bottom: 7px;
+
+  text-align: left;
+}
+
+.produto-form-group input,
+.produto-form-group textarea,
+.produto-form-group select {
+  width: 100%;
+
+  padding: 13px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 5px;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  font-size: 14px;
+
+  outline: none;
+
+  background: white;
+}
+
+.produto-form-group textarea {
+  resize: vertical;
+
+  min-height: 100px;
+}
+
+.produto-form-group input:focus,
+.produto-form-group textarea:focus,
+.produto-form-group select:focus {
+  border-color: #ff3131;
+}
+
+.produto-form-group select {
+  cursor: pointer;
+}
+
+/* BOTÃO */
+
+.produto-submit {
+  width: 100%;
+
+  padding: 15px;
+
+  margin-top: 5px;
+
+  border: none;
+
+  border-radius: 5px;
+
+  background: #ff3131;
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+}
+
+.produto-submit:hover {
+  background: #e62525;
+}

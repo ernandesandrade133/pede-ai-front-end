@@ -1,0 +1,152 @@
+.cadastro {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  background: #ffffff;
+}
+
+.cadastro-content {
+  width: 100%;
+  max-width: 390px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+.cadastro-logo {
+  width: 150px;
+  height: 155px;
+
+  background: #ff3131;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 25px;
+}
+
+.cadastro-icon {
+  width: 55px;
+  height: 55px;
+
+  background: white;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 28px;
+
+  margin-bottom: 8px;
+}
+
+.cadastro-logo h1 {
+  color: white;
+
+  font-size: 28px;
+
+  line-height: 0.9;
+
+  margin: 0;
+
+  font-weight: 800;
+}
+
+.cadastro h2 {
+  font-size: 25px;
+
+  margin-bottom: 20px;
+
+  color: #333;
+
+  font-weight: 800;
+}
+
+.cadastro-form {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+}
+
+.cadastro-form input {
+  width: 100%;
+
+  padding: 14px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 5px;
+
+  font-size: 15px;
+
+  outline: none;
+}
+
+.cadastro-form input:focus {
+  border-color: #ff3131;
+}
+
+.cadastro-form button {
+  width: 100%;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 5px;
+
+  background: #ff3131;
+
+  color: white;
+
+  font-weight: bold;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+  margin-top: 5px;
+}
+
+.cadastro-form button:hover {
+  background: #e62525;
+}
+
+.cadastro-login-text {
+  margin-top: 20px;
+
+  margin-bottom: 8px;
+
+  color: #666;
+
+  font-size: 14px;
+}
+
+.cadastro-login-link {
+  color: #ff3131;
+
+  font-weight: bold;
+
+  text-decoration: none;
+
+  font-size: 14px;
+}
+
+.cadastro-login-link:hover {
+  text-decoration: underline;
+}
