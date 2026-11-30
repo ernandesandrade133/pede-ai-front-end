@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
+import api from "../../services/api";
 
 import "./CadastroProduto.css";
 
@@ -11,7 +12,7 @@ function CadastroProduto() {
   const [categoria, setCategoria] = useState("");
   const [preco, setPreco] = useState("");
 
-  function cadastrarProduto(event) {
+  async function cadastrarProduto(event) {
     event.preventDefault();
 
     if (nome.trim() === "" || categoria === "" || preco === "") {
@@ -19,39 +20,26 @@ function CadastroProduto() {
       return;
     }
 
-    const novoProduto = {
-      id: Date.now(),
-      nome: nome,
-      descricao: descricao,
-      categoria: categoria,
-      preco: preco,
-    };
+    try {
+      await api.post("/products", {
+        name: nome,
+        description: descricao,
+        category: categoria,
+        price: Number(preco),
+        available: true,
+      });
 
-    const produtosExistentes = JSON.parse(
-      localStorage.getItem("produtos") || "[]"
-    );
-
-    const novaLista = [
-      ...produtosExistentes,
-      novoProduto,
-    ];
-
-    localStorage.setItem(
-      "produtos",
-      JSON.stringify(novaLista)
-    );
-
-    alert("Produto cadastrado com sucesso!");
-
-    navigate("/produtos");
+      alert("Produto cadastrado com sucesso!");
+      navigate("/produtos");
+    } catch (err) {
+      alert(err.response?.data?.erro || "Erro ao cadastrar produto.");
+    }
   }
 
   return (
     <div className="cadastro-produto">
       <div className="cadastro-produto-content">
-
         <header className="cadastro-produto-header">
-
           <button
             type="button"
             className="cadastro-produto-back"
@@ -65,98 +53,53 @@ function CadastroProduto() {
             <h1>Novo Produto</h1>
           </div>
 
-          <div className="cadastro-produto-icon">
-            📦
-          </div>
-
+          <div className="cadastro-produto-icon">📦</div>
         </header>
 
-        <form
-          className="produto-form"
-          onSubmit={cadastrarProduto}
-        >
-
+        <form className="produto-form" onSubmit={cadastrarProduto}>
           <div className="produto-form-group">
-
-            <label htmlFor="nome">
-              Nome do produto
-            </label>
+            <label htmlFor="nome">Nome do produto</label>
 
             <input
               id="nome"
               type="text"
               placeholder="Ex.: Hambúrguer artesanal"
               value={nome}
-              onChange={(event) =>
-                setNome(event.target.value)
-              }
+              onChange={(event) => setNome(event.target.value)}
             />
-
           </div>
 
           <div className="produto-form-group">
-
-            <label htmlFor="descricao">
-              Descrição
-            </label>
+            <label htmlFor="descricao">Descrição</label>
 
             <textarea
               id="descricao"
               placeholder="Descreva o produto..."
               rows="4"
               value={descricao}
-              onChange={(event) =>
-                setDescricao(event.target.value)
-              }
+              onChange={(event) => setDescricao(event.target.value)}
             />
-
           </div>
 
           <div className="produto-form-group">
-
-            <label htmlFor="categoria">
-              Categoria
-            </label>
+            <label htmlFor="categoria">Categoria</label>
 
             <select
               id="categoria"
               value={categoria}
-              onChange={(event) =>
-                setCategoria(event.target.value)
-              }
+              onChange={(event) => setCategoria(event.target.value)}
             >
-              <option value="">
-                Selecione uma categoria
-              </option>
-
-              <option value="Hambúrgueres">
-                Hambúrgueres
-              </option>
-
-              <option value="Pizzas">
-                Pizzas
-              </option>
-
-              <option value="Lanches">
-                Lanches
-              </option>
-
-              <option value="Bebidas">
-                Bebidas
-              </option>
-
-              <option value="Sobremesas">
-                Sobremesas
-              </option>
+              <option value="">Selecione uma categoria</option>
+              <option value="Hambúrgueres">Hambúrgueres</option>
+              <option value="Pizzas">Pizzas</option>
+              <option value="Lanches">Lanches</option>
+              <option value="Bebidas">Bebidas</option>
+              <option value="Sobremesas">Sobremesas</option>
             </select>
-
           </div>
 
           <div className="produto-form-group">
-
-            <label htmlFor="preco">
-              Preço
-            </label>
+            <label htmlFor="preco">Preço</label>
 
             <input
               id="preco"
@@ -165,22 +108,14 @@ function CadastroProduto() {
               min="0"
               placeholder="Ex.: 25,00"
               value={preco}
-              onChange={(event) =>
-                setPreco(event.target.value)
-              }
+              onChange={(event) => setPreco(event.target.value)}
             />
-
           </div>
 
-          <button
-            type="submit"
-            className="produto-submit"
-          >
+          <button type="submit" className="produto-submit">
             CADASTRAR PRODUTO
           </button>
-
         </form>
-
       </div>
     </div>
   );
